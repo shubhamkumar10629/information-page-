@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Kumar | Portfolio</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        body{
+            background:
+            linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url("backgrounf.jpg");
+
+            background-size:cover;
+            background-position:center;
+            background-attachment:fixed;
+            color:white;
+            line-height:1.6;
+        }
+
+        header{
+            background:rgba(0,0,0,0.75);
+            padding:20px;
+            text-align:center;
+        }
+
+        header h1{
+            font-size:40px;
+            margin-bottom:10px;
+        }
+
+        header p{
+            font-size:18px;
+            margin-bottom:15px;
+        }
+
+        nav ul{
+            list-style:none;
+            display:flex;
+            justify-content:center;
+            gap:30px;
+        }
+
+        nav a{
+            color:white;
+            text-decoration:none;
+            font-weight:bold;
+            transition:.3s;
+        }
+
+        nav a:hover{
+            color:#00d4ff;
+        }
+
+        main{
+            width:85%;
+            margin:auto;
+            padding:40px 0;
+        }
+
+        section{
+            background:rgba(255,255,255,0.12);
+            backdrop-filter:blur(5px);
+            margin-bottom:35px;
+            padding:30px;
+            border-radius:12px;
+        }
+
+        h2{
+            margin-bottom:20px;
+            border-bottom:2px solid white;
+            display:inline-block;
+            padding-bottom:5px;
+        }
+
+        .profile{
+            text-align:center;
+        }
+
+        .profile img{
+            width:180px;
+            height:180px;
+            border-radius:50%;
+            object-fit:cover;
+            border:5px solid white;
+            margin-bottom:20px;
+        }
+
+        .skills ul{
+            margin-left:25px;
+        }
+
+        .skills li{
+            margin:8px 0;
+        }
+
+        form{
+            display:flex;
+            flex-direction:column;
+        }
+
+        input,
+        textarea{
+            margin:10px 0 20px;
+            padding:12px;
+            border:none;
+            border-radius:6px;
+            font-size:16px;
+        }
+
+        textarea{
+            resize:vertical;
+        }
+
+        button{
+            width:170px;
+            padding:12px;
+            border:none;
+            border-radius:6px;
+            background:#00d4ff;
+            color:black;
+            font-size:16px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        button:hover{
+            background:white;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            background:rgba(0,0,0,.75);
+        }
+
+        footer a{
+            color:#00d4ff;
+            text-decoration:none;
+        }
+
+        .social a{
+            color:#00d4ff;
+            text-decoration:none;
+            margin-right:20px;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body id="top">
+
+<header>
+
+    <h1>Shubham Kumar</h1>
+
+    <p>B.Tech Student | Web Developer | Java Programmer</p>
+
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<main>
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="profile">
+
+        <img src="profile.jpeg"
+             alt="Profile picture of Shubham Kumar">
+
+        <p>
+            Hello! I am <strong>Shubham Kumar</strong>, a passionate B.Tech
+            student with a strong interest in Web Development, Java,
+            Python, Artificial Intelligence, and Problem Solving.
+            I enjoy designing responsive websites and continuously
+            improving my programming skills by working on practical
+            projects.
+        </p>
+
+        <br>
+
+        <div class="social">
+            <a href="https://github.com/shubhamkumar10629" target="_blank">GitHub</a>
+
+            <a href="www.linkedin.com/in/shubham-kumar-9b3a38312" target="_blank">LinkedIn</a>
+
+            <a href="https://leetcode.com/u/shubhamkumar10629/" target="_blank">LeetCode</a>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="skills" class="skills">
+
+    <h2>Skills</h2>
+
+    <h3>Programming Languages</h3>
+
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>C Programming</li>
+    </ul>
+
+    <br>
+
+    <h3>Tools & Technologies</h3>
+
+    <ul>
+        <li>Git & GitHub</li>
+        <li>VS Code</li>
+        <li>Bootstrap</li>
+        <li>MySQL</li>
+        <li>Responsive Web Design</li>
+    </ul>
+
+</section>
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form action="#" method="post">
+
+        <label for="name">Full Name</label>
+
+        <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+            minlength="3">
+
+        <label for="email">Email Address</label>
+
+        <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required>
+
+        <label for="phone">Phone Number</label>
+
+        <input
+            type="tel"
+            id="phone"
+            name="phone"
+            pattern="[0-9]{10}"
+            placeholder="10-digit mobile number"
+            required>
+
+        <label for="message">Message</label>
+
+        <textarea
+            id="message"
+            name="message"
+            rows="6"
+            minlength="10"
+            placeholder="Write your message..."
+            required></textarea>
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>&copy; 2026 Shubham Kumar | All Rights Reserved</p>
+
+    <p>
+        <a href="#top">Back to Top</a>
+    </p>
+
+</footer>
+
+</body>
+</html>
